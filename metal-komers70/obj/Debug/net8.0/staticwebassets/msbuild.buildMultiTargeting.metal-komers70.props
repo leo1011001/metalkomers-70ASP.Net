@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\metal-komers70.props" />
-</Project>
