@@ -2,6 +2,7 @@ const de = {
   nav: {
     home: 'Startseite',
     services: 'Dienstleistungen',
+    gallery: 'Galerie',
     contact: 'Kontakt',
   },
   header: {
@@ -12,8 +13,20 @@ const de = {
     welcome: {
       title: 'WILLKOMMEN AUF UNSERER WEBSITE',
       description:
-        'Metalkomers – 70 bietet Ihnen die Möglichkeit, die luxuriöseste Fassade zu erhalten, sowohl die komplette Herstellung und Montage als auch nur die Beschaffung und den Verkauf von hochwertigem Material in seiner reinen Form. Wir bieten unseren geschätzten Kunden Innenraumlösungen an, einschließlich Wand- und Fensterdekoration oder luxuriöse Pflanzgefäße aus Aluminium-Verbundplatten für Ihre Bäume und Blumen.',
+        'Metalkomers – 70 bietet Ihnen die Möglichkeit, die luxuriöseste Fassade zu erhalten, sowohl die komplette Herstellung und Montage als auch nur die Beschaffung und den Verkauf von hochwertigem Material in seiner reinen Form. Wir bieten unseren geschätzten Kunden Innenraumlösungen an, einschließlich Wand- und Fensterdekoration oder luxuriöse Pflanzgefäße aus Aluminium-Verbundplatten.',
     },
+    stats: {
+      title: 'IN ZAHLEN',
+      years: '25',
+      yearsLabel: 'Jahre Erfahrung',
+      projects: '500',
+      projectsLabel: 'Abgeschlossene Projekte',
+      products: '4',
+      productsLabel: 'Produktlinien',
+      clients: '200',
+      clientsLabel: 'Zufriedene Kunden',
+    },
+    marquee: 'QUALITÄT • INNOVATION • VERTRAUEN • PRÄZISION • ERFAHRUNG • ZUVERLÄSSIGKEIT • HOHER STANDARD •',
     news: {
       title: 'NEUIGKEITEN',
       items: [
@@ -41,10 +54,12 @@ const de = {
     seeLess: 'Ausblenden',
     installation: 'Montage',
     supply: 'Lieferung',
+    filterAll: 'Alle',
     items: [
       {
         id: 'saraybond',
         name: 'Saraybond',
+        badge: 'Beliebt',
         shortDesc: 'Aluminium-Verbundplatte — Keramikimitat mit reichem Farbspektrum.',
         description:
           'Die neueste Errungenschaft von SARAYGROOP ist das neue Material, das eine großartige Imitation von Keramikplatten darstellt und eine reiche Farbpalette bietet. Ideal für moderne Fassaden, verbindet es Ästhetik mit Langlebigkeit.',
@@ -52,24 +67,44 @@ const de = {
       {
         id: 'saraybond-cotta',
         name: 'Saraybond Cotta',
+        badge: 'QUALICOAT',
         shortDesc: 'QUALICOAT-Beschichtung — ähnelt Keramik, wiegt nur 7 kg/m².',
         description:
-          'Das neueste Produkt der Saray Group ist Saray Cotta. Es ähnelt einer Keramikplatte und hat eine unübertroffene Beständigkeit über die Zeit mit seiner Beschichtung (QUALICOAT). Extrem leicht und wirtschaftlich zu montieren im Vergleich zur Keramikplatte — das Gewicht beträgt nur 7 kg/m².',
+          'Das neueste Produkt der Saray Group ist Saray Cotta. Es ähnelt einer Keramikplatte und hat eine unübertroffene Beständigkeit mit seiner Beschichtung (QUALICOAT). Extrem leicht und wirtschaftlich zu montieren — das Gewicht beträgt nur 7 kg/m².',
       },
       {
         id: 'saraybond-a2',
         name: 'Saraybond A2',
+        badge: 'A2-Kern',
         shortDesc: 'Aluminiumkern 2,7 mm, Gesamtstärke 4 mm, Gewicht 4,80 kg/m².',
         description:
-          "'SARAY A2' besteht aus einem geprägten Aluminiumkern mit einer Dicke von 2,7 mm, der zwischen zwei Aluminiumplatten geklebt ist. Die Gesamtdicke beträgt 4 mm. Das Gewicht beträgt 4,80 kg/m². Bietet ausgezeichnete Steifigkeit und Widerstandsfähigkeit.",
+          "SARAY A2 besteht aus einem geprägten Aluminiumkern mit einer Dicke von 2,7 mm, der zwischen zwei Aluminiumplatten geklebt ist. Die Gesamtdicke beträgt 4 mm. Das Gewicht beträgt 4,80 kg/m². Bietet ausgezeichnete Steifigkeit und Widerstandsfähigkeit.",
       },
       {
         id: 'aluface-fr',
         name: 'ALUFACE / FR',
+        badge: 'Brandschutz',
         shortDesc: 'Feuerfester Mineralkern — für Fassaden mit hohem Brandschutzanforderungen.',
         description:
           'ALUFACE-FR besteht aus einem feuerfesten Mineralkern, der zwischen zwei Aluminiumplatten geklebt ist. Es wird hauptsächlich für die Außenverkleidung von Gebäuden verwendet, wo Feuerbeständigkeit wichtig ist. Erfüllt die strengsten Brandschutznormen.',
       },
+    ],
+  },
+  gallery: {
+    title: 'GALERIE',
+    subtitle: 'Sehen Sie unsere abgeschlossenen Projekte',
+    close: 'Schließen',
+    prev: 'Vorherige',
+    next: 'Nächste',
+    items: [
+      { caption: 'Moderne Bürofassade' },
+      { caption: 'Aluminiumverkleidung' },
+      { caption: 'Fassadensystem' },
+      { caption: 'Einkaufszentrum' },
+      { caption: 'Wohngebäude' },
+      { caption: 'Innendekoration' },
+      { caption: 'Luxusfassade' },
+      { caption: 'Industrieobjekt' },
     ],
   },
   contact: {
@@ -105,6 +140,12 @@ const de = {
       error: 'Fehler beim Senden der Nachricht. Bitte versuchen Sie es erneut.',
     },
   },
+  cookie: {
+    message:
+      'Wir verwenden Cookies, um Ihre Erfahrung zu verbessern. Durch die weitere Nutzung dieser Website stimmen Sie unserer Datenschutzrichtlinie zu.',
+    accept: 'Akzeptieren',
+    decline: 'Ablehnen',
+  },
   privacy: {
     title: 'DATENSCHUTZRICHTLINIE',
     content:
@@ -113,6 +154,7 @@ const de = {
   footer: {
     copyright: '© 2024 METALKOMERS-70. Alle Rechte vorbehalten.',
     tagline: 'Hochwertige Fassadenlösungen aus Plovdiv, Bulgarien.',
+    privacy: 'Datenschutz',
   },
 } as const
 
