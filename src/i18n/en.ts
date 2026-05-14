@@ -2,6 +2,7 @@ const en = {
   nav: {
     home: 'Home',
     services: 'Services',
+    gallery: 'Gallery',
     contact: 'Contact',
   },
   header: {
@@ -14,6 +15,18 @@ const en = {
       description:
         'Metalkomers – 70 offers you the opportunity to have the most luxurious facade, both the complete fabrication and installation, as well as only procurement and sale of high-quality material in its pure form. We offer our dear customers interior solutions including wall and window decorations or luxury aluminium composite panel planters for your trees and flowers.',
     },
+    stats: {
+      title: 'BY THE NUMBERS',
+      years: '25',
+      yearsLabel: 'Years of experience',
+      projects: '500',
+      projectsLabel: 'Completed projects',
+      products: '4',
+      productsLabel: 'Product lines',
+      clients: '200',
+      clientsLabel: 'Satisfied clients',
+    },
+    marquee: 'QUALITY • INNOVATION • TRUST • PRECISION • EXPERTISE • RELIABILITY • HIGH STANDARDS •',
     news: {
       title: 'NEWS',
       items: [
@@ -40,10 +53,12 @@ const en = {
     seeLess: 'Hide',
     installation: 'Installation',
     supply: 'Supply',
+    filterAll: 'All',
     items: [
       {
         id: 'saraybond',
         name: 'Saraybond',
+        badge: 'Popular',
         shortDesc: 'Aluminium composite panel — ceramic imitation with a rich colour range.',
         description:
           'The latest achievement of SARAYGROOP is the new material which is a great imitation of ceramic plates, offering a rich range of colours. Ideal for modern facades, it combines aesthetics with durability.',
@@ -51,24 +66,44 @@ const en = {
       {
         id: 'saraybond-cotta',
         name: 'Saraybond Cotta',
+        badge: 'QUALICOAT',
         shortDesc: 'QUALICOAT coating — resembles ceramic, weighs only 7 kg/m².',
         description:
-          'The newest product of the Saray Group is Saray Cotta, it resembles a ceramic plate, it has an unsurpassed resistance over time with its coating (QUALICOAT). Extremely easy and economical to hang compared to the ceramic plate, its weight is only 7 kg/m².',
+          'The newest product of the Saray Group is Saray Cotta, it resembles a ceramic plate, it has an unsurpassed resistance over time with its coating (QUALICOAT). Extremely easy and economical to install, its weight is only 7 kg/m².',
       },
       {
         id: 'saraybond-a2',
         name: 'Saraybond A2',
+        badge: 'A2 Core',
         shortDesc: 'Aluminium core 2.7 mm, total thickness 4 mm, weight 4.80 kg/m².',
         description:
-          "'SARAY A2' consists of one embossed aluminium core with a thickness of 2.7 mm, glued between two aluminium sheets. The overall thickness is 4 mm. Its weight is 4.80 kg/m². Delivers excellent rigidity and resistance.",
+          "SARAY A2 consists of one embossed aluminium core with a thickness of 2.7 mm, glued between two aluminium sheets. The overall thickness is 4 mm. Its weight is 4.80 kg/m². Delivers excellent rigidity and resistance.",
       },
       {
         id: 'aluface-fr',
         name: 'ALUFACE / FR',
+        badge: 'Fire Rated',
         shortDesc: 'Refractory mineral core — for facades requiring high fire resistance.',
         description:
           'ALUFACE-FR consists of a refractory mineral core glued between two aluminium sheets. Mainly used for exterior cladding of buildings where fire resistance is important. Meets the strictest fire safety standards.',
       },
+    ],
+  },
+  gallery: {
+    title: 'GALLERY',
+    subtitle: 'Browse our completed projects',
+    close: 'Close',
+    prev: 'Previous',
+    next: 'Next',
+    items: [
+      { caption: 'Modern Office Facade' },
+      { caption: 'Aluminium Cladding' },
+      { caption: 'Facade System' },
+      { caption: 'Commercial Centre' },
+      { caption: 'Residential Building' },
+      { caption: 'Interior Decoration' },
+      { caption: 'Luxury Facade' },
+      { caption: 'Industrial Object' },
     ],
   },
   contact: {
@@ -104,6 +139,12 @@ const en = {
       error: 'Error sending message. Please try again.',
     },
   },
+  cookie: {
+    message:
+      'We use cookies to improve your experience. By continuing to use this site you agree to our privacy policy.',
+    accept: 'Accept',
+    decline: 'Decline',
+  },
   privacy: {
     title: 'PRIVACY POLICY',
     content:
@@ -112,6 +153,7 @@ const en = {
   footer: {
     copyright: '© 2024 METALKOMERS-70. All rights reserved.',
     tagline: 'High-quality facade solutions from Plovdiv, Bulgaria.',
+    privacy: 'Privacy',
   },
 } as const
 

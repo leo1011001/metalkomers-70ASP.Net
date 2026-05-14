@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const SERVICE_IMAGES: Record<string, string> = {
   'saraybond': '/images/saraybond.jpg',
@@ -11,6 +12,7 @@ const SERVICE_IMAGES: Record<string, string> = {
 interface ServiceItem {
   id: string
   name: string
+  badge: string
   shortDesc: string
   description: string
 }
@@ -19,6 +21,7 @@ export default function Services() {
   const { t } = useTranslation()
   const [expanded, setExpanded] = useState<string | null>(null)
   const items = t('services.items', { returnObjects: true }) as ServiceItem[]
+  const gridRef = useScrollReveal()
 
   return (
     <main className="page-services">
@@ -32,7 +35,10 @@ export default function Services() {
 
       <section className="section">
         <div className="section__inner">
-          <div className="services-grid">
+          <div
+            className="services-grid reveal-target"
+            ref={gridRef as React.RefObject<HTMLDivElement>}
+          >
             {items.map(item => (
               <article
                 key={item.id}
@@ -49,6 +55,7 @@ export default function Services() {
                     }}
                   />
                   <div className="service-card__img-overlay" />
+                  <span className="service-card__badge">{item.badge}</span>
                 </div>
                 <div className="service-card__body">
                   <h3 className="service-card__name">{item.name}</h3>
@@ -61,9 +68,7 @@ export default function Services() {
                     onClick={() => setExpanded(expanded === item.id ? null : item.id)}
                   >
                     {expanded === item.id ? t('services.seeLess') : t('services.seeMore')}
-                    <span className={`service-card__arrow${expanded === item.id ? ' service-card__arrow--up' : ''}`}>
-                      ↓
-                    </span>
+                    <span className={`service-card__arrow${expanded === item.id ? ' service-card__arrow--up' : ''}`}>↓</span>
                   </button>
                 </div>
               </article>
